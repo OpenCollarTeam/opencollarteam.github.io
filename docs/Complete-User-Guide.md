@@ -48,6 +48,7 @@ OpenCollar uses a modular architecture. There is a set of core scripts required 
 ## Manual Pages for Extra Apps and AddOns Available on Git or at OpenCollar Headquarters
 * [Spy](/docs/Spy)
 * [CageHome](/docs/Cage_Home)
+* [Cuffs Manual](docs/OCCuffs_Manual)
 
 ##  Development
 * [Development Life Cycle](/docs/Development-Life-Cycle)
