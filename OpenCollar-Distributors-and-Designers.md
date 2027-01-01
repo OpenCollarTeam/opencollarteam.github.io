@@ -21,10 +21,6 @@ AmicusMywolf, Adastra Furry Club
 Furry Club & Beach  
 [http://maps.secondlife.com/secondlife/Zaire/161/182/11](http://maps.secondlife.com/secondlife/Zaire/161/182/11)  
 
-AppleCinnamon Blackheart, The Crazy Cow Creamery  
-Muffin's Milker Milking Creamery  
-[http://maps.secondlife.com/secondlife/Xtreme/10/177/21](http://maps.secondlife.com/secondlife/Xtreme/10/177/21)  
-
 AussiePaul, Pauls Place of Paradise   
 Beach House   
 [http://maps.secondlife.com/secondlife/Odie/249/212/32](http://maps.secondlife.com/secondlife/Odie/249/212/32)   
@@ -73,15 +69,11 @@ BDSM & D/s roleplay
 
 Lukai Zufreur, Rubber Kingdom.  
 Clubs, Shopping and Roleplay Areas.  
-[https://maps.secondlife.com/secondlife/Rubber%20Kingdom/232/206/514](https://maps.secondlife.com/secondlife/Rubber%20Kingdom/232/206/514).  
+[https://maps.secondlife.com/secondlife/Rubber Kingdom/232/206/514](https://maps.secondlife.com/secondlife/Rubber%20Kingdom/232/206/514).  
 
 Mia Nightwish, BCH Bondage Club Hub  
 Roleplay, Hangout  
-[http://maps.secondlife.com/secondlife/Nether/167/176/23](http://maps.secondlife.com/secondlife/Nether/167/176/23)  
-
-Pingout Duffield, Erotica Island   
-Club, Shops, Roleplay Areas   
-[http://maps.secondlife.com/secondlife/Erotica Island/41/67/1524](http://maps.secondlife.com/secondlife/Erotica%20Island/41/67/1524)   
+[http://maps.secondlife.com/secondlife/Nether/160/180/24](http://maps.secondlife.com/secondlife/Nether/160/180/24)  
 
 Silkie Serenade, K-Bar West  
 Western Themed D/s Roleplay  
@@ -110,10 +102,6 @@ Inworld Playground & Shop
 Vincent Weigler, Open Bar   
 BDSM RP and Lifestyle Community, realistic immersion (RLV and Experience)   
 [http://maps.secondlife.com/secondlife/Remember/132/134/3001](http://maps.secondlife.com/secondlife/Remember/132/134/3001)   
-
-Wil Youngblood, Sex Cottage in the Woods  
-Gaty, Hetro, BDSM sex area on Adult mainland  
-[https://maps.secondlife.com/secondlife/Reanna/172/247/62](https://maps.secondlife.com/secondlife/Reanna/172/247/62)  
 
 OpenCollar Backup, Keraxic   
 Backup Location   
